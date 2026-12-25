@@ -1,0 +1,2 @@
+# astrbot_plugin_bangboo
+适配于astrbot的邦布生成插件
