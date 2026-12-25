@@ -1,0 +1,26 @@
+name: astrbot_plugin_bangboo
+display_name: 邦布头像生成器
+short_desc: 发送 @群友 /邦布生成 <邦布名> 将头像以领口半嵌大头风 P 到绝区零 46 只邦布头上，支持全部 S/A/剧情邦布切换、底部漫画大字与高清图鉴列表。
+desc: |
+  绝区零主题群聊娱乐插件（娱乐分组），完整适配 WeChat Native（agent-wechat v4.10.0+）与 QQ / Telegram / Discord 多平台：
+  - 内置全部 46 只绝区零邦布离线透明底官方立绘与逐只精调的「领口半嵌大头」几何参数（22 只 S 级、21 只 A 级、3 只经典剧情邦布：伊埃斯 / 原型邦布 / 流浪布）；
+  - 发送「@群友 /邦布生成 <邦布名>」「/邦布生成 @群友 <邦布名>」「/邦布生成@群友 <邦布名>」或引用消息回复，即可自动拉取对方微信头像生成大头漫画描边造型，同时保留绒毛围领、鲨鱼下颚、围巾、颈枕与纸袋前缘的前景半嵌遮挡，微信小图清晰又呆萌；
+  - 支持中文全称、英文名、常用别名（如 鲨鱼布/管家/社畜布/纸袋/帕姆/01号）、编号（#01~#46）及「随机」切换；
+  - 支持底部漫画粗黑描边白字文案（如 文案=恩 或 "嗯呢哒"）、透明/纯色背景、头像翻转/缩放/偏移微调，以及 /邦布列表 高清合集图鉴与 /邦布绑定头像。
+version: v1.0.0
+author: GioGio2do
+repo: https://github.com/GioGio2do/astrbot_plugin_bangboo
+category: entertainment
+astrbot_version: ">=4.0.0"
+support_platforms:
+  - wechat_native
+  - aiocqhttp
+  - telegram
+  - discord
+tags:
+  - 娱乐
+  - 绝区零
+  - 邦布
+  - 头像
+  - 表情包
+  - 微信

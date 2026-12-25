@@ -1,0 +1,136 @@
+{
+  "general": {
+    "description": "基础与默认邦布设置",
+    "type": "object",
+    "items": {
+      "enabled": {
+        "description": "开启邦布头像生成功能",
+        "type": "bool",
+        "default": true,
+        "hint": "关闭后 /邦布生成 指令将提示功能已关闭。"
+      },
+      "default_bangboo": {
+        "description": "默认邦布名称",
+        "type": "string",
+        "default": "随机",
+        "hint": "指令未填写 <邦布名> 时使用的默认邦布。填「随机」每次随机抽取，也可填任意邦布名（如 梦游布、伊埃斯、纸袋布、鲨牙布）。"
+      },
+      "cooldown_seconds": {
+        "description": "单人冷却时间（秒）",
+        "type": "int",
+        "default": 3,
+        "hint": "可设为 0–300。设为 0 关闭冷却；参数错误或拉图失败不会触发冷却。"
+      }
+    }
+  },
+  "render": {
+    "description": "领口半嵌大头渲染默认参数",
+    "type": "object",
+    "items": {
+      "resolution": {
+        "description": "输出图片边长（像素）",
+        "type": "int",
+        "default": 512,
+        "hint": "输出图片宽度像素（256–1024），512 为官方素材原生清晰度，兼顾清晰度与微信传输速度。"
+      },
+      "avatar_scale": {
+        "description": "大头缩放倍率",
+        "type": "float",
+        "default": 1.0,
+        "hint": "在每只邦布精调大头尺寸上的微调倍率（0.6–1.6），1.0 为默认最佳比例。"
+      },
+      "offset_x": {
+        "description": "头像水平偏移（像素）",
+        "type": "int",
+        "default": 0,
+        "hint": "基于 512px 基准画布微调（-60–60），负值向左、正值向右。"
+      },
+      "offset_y": {
+        "description": "头像垂直偏移（像素）",
+        "type": "int",
+        "default": 0,
+        "hint": "基于 512px 基准画布微调（-60–60），负值向上、正值向下。"
+      },
+      "flip": {
+        "description": "默认水平镜像头像",
+        "type": "bool",
+        "default": false,
+        "hint": "开启后左右镜像翻转大头头像。"
+      },
+      "collar_tuck": {
+        "description": "启用领口前景半嵌遮挡",
+        "type": "bool",
+        "default": true,
+        "hint": "开启后保留邦布下方的绒毛围领、围巾、颈枕、鲨鱼下颚或纸袋前缘遮挡下巴，还原“脑袋埋进邦布衣服里”的呆萌效果。"
+      },
+      "outline": {
+        "description": "启用漫画粗黑描边",
+        "type": "bool",
+        "default": true,
+        "hint": "为大头圆形头像添加与绝区零邦布一致的漫画粗黑描边及柔和投影。"
+      },
+      "background_mode": {
+        "description": "输出背景模式",
+        "type": "string",
+        "options": ["solid", "transparent"],
+        "labels": ["纯色背景（微信推荐，防暗黑模式黑底）", "透明背景（PNG 透明底）"],
+        "default": "solid",
+        "hint": "微信普通大图预览或压缩时透明 PNG 可能变黑底，默认纯白/浅色背景显示最稳；指令带「透明」可随时临时切透明底。"
+      },
+      "background_color": {
+        "description": "纯色背景色号",
+        "type": "string",
+        "default": "#FFFFFF",
+        "hint": "仅当背景模式为“纯色背景”时生效，填写 6 位十六进制颜色，如 #FFFFFF、#F4F6FA、#FFE4EE。"
+      }
+    }
+  },
+  "reply": {
+    "description": "回复样式设置",
+    "type": "object",
+    "items": {
+      "show_caption": {
+        "description": "发图时附带文字文案",
+        "type": "bool",
+        "default": false,
+        "hint": "默认关闭（只发纯净图片，在 WeChat Native 下体验最佳）；开启后会在图片前附带下方文案。"
+      },
+      "caption_template": {
+        "description": "互动文案模板",
+        "type": "string",
+        "default": "{target} 变成了 {bangboo}！嗯呢~",
+        "hint": "支持占位符：{sender}（发送者）、{target}（目标对象）、{bangboo}（邦布名称）。"
+      }
+    }
+  },
+  "cache": {
+    "description": "头像缓存、最近图片缓存与网络超时",
+    "type": "object",
+    "items": {
+      "avatar_cache_ttl_minutes": {
+        "description": "头像内存缓存时长（分钟）",
+        "type": "int",
+        "default": 30,
+        "hint": "可设为 0–1440。设为 0 关闭头像缓存。"
+      },
+      "avatar_cache_max_entries": {
+        "description": "头像缓存数量上限",
+        "type": "int",
+        "default": 128,
+        "hint": "可设为 0–512。超过上限按 LRU 自动淘汰。"
+      },
+      "request_timeout_seconds": {
+        "description": "头像/图片下载超时（秒）",
+        "type": "int",
+        "default": 8,
+        "hint": "可设为 3–30。建连超时固定不超过 4 秒。"
+      },
+      "recent_image_ttl_seconds": {
+        "description": "微信最近图片缓存时长（秒）",
+        "type": "int",
+        "default": 180,
+        "hint": "适配微信先发图、再发 /邦布生成 或 /邦布绑定头像 时的有效窗口（0–600 秒，0 关闭）。"
+      }
+    }
+  }
+}

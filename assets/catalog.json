@@ -1,0 +1,1331 @@
+{
+  "version": 2,
+  "count": 46,
+  "bangboos": [
+    {
+      "id": "sleepwalkerboo",
+      "index": 1,
+      "name_zh": "梦游布",
+      "name_en": "Sleepwalkerboo",
+      "rank": "S",
+      "tag": "挽昼",
+      "aliases": [
+        "梦游",
+        "睡布",
+        "睡衣布",
+        "挽昼布"
+      ],
+      "sprite": "sprites/01_梦游布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 174,
+        "diam": 196,
+        "collar_y": 244,
+        "collar_curve": 22.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "ariel",
+      "index": 2,
+      "name_zh": "艾瑞儿",
+      "name_en": "Ariel",
+      "rank": "S",
+      "tag": "达识结社",
+      "aliases": [
+        "艾瑞尔",
+        "白鬼布",
+        "幽灵妹"
+      ],
+      "sprite": "sprites/02_艾瑞儿.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 202,
+        "cy": 172,
+        "diam": 192,
+        "collar_y": 244,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "ultra_jake",
+      "index": 3,
+      "name_zh": "超极杰克",
+      "name_en": "Ultra Jake",
+      "rank": "S",
+      "tag": "罗斯凯利法",
+      "aliases": [
+        "超级杰克",
+        "杰克",
+        "杰克布"
+      ],
+      "sprite": "sprites/03_超极杰克.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 180,
+        "diam": 194,
+        "collar_y": 250,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "biggest_fan",
+      "index": 4,
+      "name_zh": "阿饭",
+      "name_en": "Biggest Fan",
+      "rank": "S",
+      "tag": "妄想天使",
+      "aliases": [
+        "铁粉布",
+        "粉丝布",
+        "打call布",
+        "应援布"
+      ],
+      "sprite": "sprites/04_阿饭.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 248,
+        "collar_curve": 12.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "sprout",
+      "index": 5,
+      "name_zh": "芽芽",
+      "name_en": "Sprout",
+      "rank": "S",
+      "tag": "云岿山",
+      "aliases": [
+        "小芽",
+        "豆芽布",
+        "鸡布",
+        "小鸡布"
+      ],
+      "sprite": "sprites/05_芽芽.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 184,
+        "diam": 186,
+        "collar_y": 252,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "birkblick",
+      "index": 6,
+      "name_zh": "比克布利克",
+      "name_en": "Birkblick",
+      "rank": "S",
+      "tag": "坎卜斯黑枝",
+      "aliases": [
+        "比克",
+        "相机布",
+        "监控布"
+      ],
+      "sprite": "sprites/06_比克布利克.png",
+      "size": [
+        512,
+        576
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 222,
+        "diam": 190,
+        "collar_y": 292,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "mercury",
+      "index": 7,
+      "name_zh": "「墨丘利」",
+      "name_en": "Mercury",
+      "rank": "S",
+      "tag": "奥波勒斯小队",
+      "aliases": [
+        "墨丘利",
+        "水银布",
+        "防卫军布"
+      ],
+      "sprite": "sprites/07_墨丘利.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 176,
+        "diam": 194,
+        "collar_y": 248,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "miss_esme",
+      "index": 8,
+      "name_zh": "艾丝弥小姐",
+      "name_en": "Miss Esme",
+      "rank": "S",
+      "tag": "怪啖屋",
+      "aliases": [
+        "艾丝弥",
+        "爱丝弥",
+        "爱丝弥小姐",
+        "蝴蝶结布"
+      ],
+      "sprite": "sprites/08_艾丝弥小姐.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 184,
+        "diam": 190,
+        "collar_y": 252,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "belion",
+      "index": 9,
+      "name_zh": "狮耶",
+      "name_en": "Belion",
+      "rank": "S",
+      "tag": "云岿山",
+      "aliases": [
+        "狮子布",
+        "小狮",
+        "醒狮布"
+      ],
+      "sprite": "sprites/09_狮耶.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 192,
+        "collar_y": 250,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "robin",
+      "index": 10,
+      "name_zh": "罗宾",
+      "name_en": "Robin",
+      "rank": "S",
+      "tag": "反舌鸟",
+      "aliases": [
+        "怪盗布",
+        "面具布",
+        "反舌鸟布"
+      ],
+      "sprite": "sprites/10_罗宾.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 248,
+        "collar_curve": 20.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "snap",
+      "index": 11,
+      "name_zh": "咔嚓仔",
+      "name_en": "Snap",
+      "rank": "S",
+      "tag": "天琴座",
+      "aliases": [
+        "咔嚓",
+        "拍照布",
+        "快门布",
+        "摄影布"
+      ],
+      "sprite": "sprites/11_咔嚓仔.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 248,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "agent_gulliver",
+      "index": 12,
+      "name_zh": "格列佛探员",
+      "name_en": "Agent Gulliver",
+      "rank": "S",
+      "tag": "对空六课",
+      "aliases": [
+        "格列佛",
+        "探员布",
+        "六课布",
+        "特工布"
+      ],
+      "sprite": "sprites/12_格列佛探员.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 184,
+        "diam": 192,
+        "collar_y": 252,
+        "collar_curve": 12.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "red_moccus",
+      "index": 13,
+      "name_zh": "赤红莫库斯",
+      "name_en": "Red Moccus",
+      "rank": "S",
+      "tag": "卡吕冬之子",
+      "aliases": [
+        "莫库斯",
+        "猪布",
+        "小野猪",
+        "卡吕冬布"
+      ],
+      "sprite": "sprites/13_赤红莫库斯.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 194,
+        "collar_y": 250,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "officer_cui",
+      "index": 14,
+      "name_zh": "阿崔巡查",
+      "name_en": "Officer Cui",
+      "rank": "S",
+      "tag": "刑侦特勤组",
+      "aliases": [
+        "阿崔",
+        "巡查布",
+        "警察布",
+        "警布",
+        "特勤布"
+      ],
+      "sprite": "sprites/14_阿崔巡查.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 248,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "resonaboo",
+      "index": 15,
+      "name_zh": "共鸣布",
+      "name_en": "Resonaboo",
+      "rank": "S",
+      "tag": "以太属性",
+      "aliases": [
+        "共鸣",
+        "音响布",
+        "以太布"
+      ],
+      "sprite": "sprites/15_共鸣布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 182,
+        "diam": 192,
+        "collar_y": 252,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "bangvolver",
+      "index": 16,
+      "name_zh": "左轮布",
+      "name_en": "Bangvolver",
+      "rank": "S",
+      "tag": "物理属性",
+      "aliases": [
+        "左轮",
+        "手枪布",
+        "枪布"
+      ],
+      "sprite": "sprites/16_左轮布.png",
+      "size": [
+        512,
+        576
+      ],
+      "head": {
+        "cx": 202,
+        "cy": 220,
+        "diam": 190,
+        "collar_y": 286,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "plugboo",
+      "index": 17,
+      "name_zh": "插头布",
+      "name_en": "Plugboo",
+      "rank": "S",
+      "tag": "电属性",
+      "aliases": [
+        "插头",
+        "插座布",
+        "电插头",
+        "宇航布"
+      ],
+      "sprite": "sprites/17_插头布.png",
+      "size": [
+        512,
+        576
+      ],
+      "head": {
+        "cx": 204,
+        "cy": 212,
+        "diam": 192,
+        "collar_y": 280,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": [
+          110,
+          205,
+          255,
+          28
+        ]
+      }
+    },
+    {
+      "id": "safety",
+      "index": 18,
+      "name_zh": "阿全",
+      "name_en": "Safety",
+      "rank": "S",
+      "tag": "白祇重工",
+      "aliases": [
+        "安全布",
+        "工地布",
+        "安全帽布",
+        "白祇布"
+      ],
+      "sprite": "sprites/18_阿全.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 184,
+        "diam": 190,
+        "collar_y": 252,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "amillion",
+      "index": 19,
+      "name_zh": "艾米莉安",
+      "name_en": "Amillion",
+      "rank": "S",
+      "tag": "狡兔屋",
+      "aliases": [
+        "狡兔布",
+        "米莉安",
+        "绿布"
+      ],
+      "sprite": "sprites/19_艾米莉安.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 192,
+        "collar_y": 248,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "rocketboo",
+      "index": 20,
+      "name_zh": "飚速布",
+      "name_en": "Rocketboo",
+      "rank": "S",
+      "tag": "火属性",
+      "aliases": [
+        "飙速布",
+        "火箭布",
+        "飚速",
+        "飙速"
+      ],
+      "sprite": "sprites/20_飚速布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 190,
+        "collar_y": 246,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "butler",
+      "index": 21,
+      "name_zh": "巴特勒",
+      "name_en": "Butler",
+      "rank": "S",
+      "tag": "维多利亚家政",
+      "aliases": [
+        "管家布",
+        "管家",
+        "执事布",
+        "家政布"
+      ],
+      "sprite": "sprites/21_巴特勒.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 248,
+        "collar_curve": 20.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "sharkboo",
+      "index": 22,
+      "name_zh": "鲨牙布",
+      "name_en": "Sharkboo",
+      "rank": "S",
+      "tag": "冰属性",
+      "aliases": [
+        "鲨鱼布",
+        "鲨鱼",
+        "鲨牙",
+        "艾莲布"
+      ],
+      "sprite": "sprites/22_鲨牙布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 204,
+        "cy": 186,
+        "diam": 192,
+        "collar_y": 256,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "pom_pom",
+      "index": 23,
+      "name_zh": "「帕姆」",
+      "name_en": "Pom-Pom",
+      "rank": "A",
+      "tag": "星铁联动/活动",
+      "aliases": [
+        "帕姆",
+        "列车长",
+        "星铁帕姆",
+        "崩铁帕姆"
+      ],
+      "sprite": "sprites/23_帕姆.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 202,
+        "cy": 192,
+        "diam": 174,
+        "collar_y": 252,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "booltergeist",
+      "index": 24,
+      "name_zh": "幽浮布",
+      "name_en": "Booltergeist",
+      "rank": "A",
+      "tag": "以太/活动",
+      "aliases": [
+        "幽灵布",
+        "幽浮",
+        "鬼布",
+        "阿飘布"
+      ],
+      "sprite": "sprites/24_幽浮布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 204,
+        "cy": 186,
+        "diam": 192,
+        "collar_y": 260,
+        "collar_curve": 10.0,
+        "feather": 12,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "brawlerboo",
+      "index": 25,
+      "name_zh": "格斗布",
+      "name_en": "Brawlerboo",
+      "rank": "A",
+      "tag": "物理",
+      "aliases": [
+        "格斗",
+        "拳击布",
+        "红布"
+      ],
+      "sprite": "sprites/25_格斗布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 250,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "baddieboo",
+      "index": 26,
+      "name_zh": "不良布",
+      "name_en": "Baddieboo",
+      "rank": "A",
+      "tag": "以太",
+      "aliases": [
+        "不良",
+        "绷带布",
+        "叛逆布"
+      ],
+      "sprite": "sprites/26_不良布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 192,
+        "collar_y": 248,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "knightboo",
+      "index": 27,
+      "name_zh": "骑士布",
+      "name_en": "Knightboo",
+      "rank": "A",
+      "tag": "以太/活动",
+      "aliases": [
+        "骑士",
+        "盔甲布",
+        "铁甲布"
+      ],
+      "sprite": "sprites/27_骑士布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 186,
+        "diam": 190,
+        "collar_y": 255,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "excaliboo",
+      "index": 28,
+      "name_zh": "圣剑布",
+      "name_en": "Excaliboo",
+      "rank": "A",
+      "tag": "命破/活动",
+      "aliases": [
+        "圣剑",
+        "皇冠布",
+        "王者布",
+        "呆毛王布"
+      ],
+      "sprite": "sprites/28_圣剑布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 192,
+        "collar_y": 248,
+        "collar_curve": 20.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "bild_n_boolok",
+      "index": 29,
+      "name_zh": "乐玩布",
+      "name_en": "Bild N. Boolok",
+      "rank": "A",
+      "tag": "积木/活动",
+      "aliases": [
+        "乐玩",
+        "积木布",
+        "乐高布"
+      ],
+      "sprite": "sprites/29_乐玩布.png",
+      "size": [
+        512,
+        576
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 222,
+        "diam": 190,
+        "collar_y": 292,
+        "collar_curve": 12.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "overtimeboo",
+      "index": 30,
+      "name_zh": "加班布",
+      "name_en": "Overtimeboo",
+      "rank": "A",
+      "tag": "活动奖励",
+      "aliases": [
+        "加班",
+        "社畜布",
+        "牛马布",
+        "打工人布",
+        "打工人"
+      ],
+      "sprite": "sprites/30_加班布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 202,
+        "cy": 176,
+        "diam": 194,
+        "collar_y": 246,
+        "collar_curve": 24.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "luckyboo",
+      "index": 31,
+      "name_zh": "招财布",
+      "name_en": "Luckyboo",
+      "rank": "A",
+      "tag": "物理/活动",
+      "aliases": [
+        "招财",
+        "招财猫",
+        "一丁尼布",
+        "铃铛布"
+      ],
+      "sprite": "sprites/31_招财布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 192,
+        "collar_y": 248,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "booressure",
+      "index": 32,
+      "name_zh": "气压布",
+      "name_en": "Booressure",
+      "rank": "A",
+      "tag": "支援/回能",
+      "aliases": [
+        "气压",
+        "仪表布",
+        "压力表布"
+      ],
+      "sprite": "sprites/32_气压布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 184,
+        "diam": 190,
+        "collar_y": 252,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "electroboo",
+      "index": 33,
+      "name_zh": "电击布",
+      "name_en": "Electroboo",
+      "rank": "A",
+      "tag": "电属性",
+      "aliases": [
+        "电击",
+        "电池布",
+        "电布",
+        "高压布"
+      ],
+      "sprite": "sprites/33_电击布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 184,
+        "diam": 190,
+        "collar_y": 252,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "exploreboo",
+      "index": 34,
+      "name_zh": "寻宝布",
+      "name_en": "Exploreboo",
+      "rank": "A",
+      "tag": "支援/回复",
+      "aliases": [
+        "寻宝",
+        "探险布",
+        "冒险布"
+      ],
+      "sprite": "sprites/34_寻宝布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 192,
+        "diam": 186,
+        "collar_y": 258,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "avocaboo",
+      "index": 35,
+      "name_zh": "果核布",
+      "name_en": "Avocaboo",
+      "rank": "A",
+      "tag": "治疗/回复",
+      "aliases": [
+        "果核",
+        "牛油果布",
+        "鳄梨布",
+        "牛油果"
+      ],
+      "sprite": "sprites/35_果核布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 192,
+        "collar_y": 248,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "bagboo",
+      "index": 36,
+      "name_zh": "纸袋布",
+      "name_en": "Bagboo",
+      "rank": "A",
+      "tag": "物理",
+      "aliases": [
+        "纸袋",
+        "牛皮纸袋",
+        "套袋布"
+      ],
+      "sprite": "sprites/36_纸袋布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 188,
+        "cy": 186,
+        "diam": 194,
+        "collar_y": 254,
+        "collar_curve": 10.0,
+        "feather": 12,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "boollseye",
+      "index": 37,
+      "name_zh": "飞靶布",
+      "name_en": "Boollseye",
+      "rank": "A",
+      "tag": "物理",
+      "aliases": [
+        "飞靶",
+        "靶子布",
+        "飞镖布",
+        "标靶布"
+      ],
+      "sprite": "sprites/37_飞靶布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 194,
+        "cy": 182,
+        "diam": 192,
+        "collar_y": 254,
+        "collar_curve": 12.0,
+        "feather": 10,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "penguinboo",
+      "index": 38,
+      "name_zh": "企鹅布",
+      "name_en": "Penguinboo",
+      "rank": "A",
+      "tag": "冰属性",
+      "aliases": [
+        "企鹅",
+        "企鹅宝宝"
+      ],
+      "sprite": "sprites/38_企鹅布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 192,
+        "collar_y": 250,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "paperboo",
+      "index": 39,
+      "name_zh": "纸壳布",
+      "name_en": "Paperboo",
+      "rank": "A",
+      "tag": "防御/护盾",
+      "aliases": [
+        "纸壳",
+        "纸箱布",
+        "快递箱布",
+        "纸盒布"
+      ],
+      "sprite": "sprites/39_纸壳布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 196,
+        "cy": 188,
+        "diam": 190,
+        "collar_y": 256,
+        "collar_curve": 12.0,
+        "feather": 10,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "magnetiboo",
+      "index": 40,
+      "name_zh": "磁力布",
+      "name_en": "Magnetiboo",
+      "rank": "A",
+      "tag": "物理/聚怪",
+      "aliases": [
+        "磁力",
+        "磁铁布",
+        "吸铁石布"
+      ],
+      "sprite": "sprites/40_磁力布.png",
+      "size": [
+        512,
+        576
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 218,
+        "diam": 190,
+        "collar_y": 288,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "sumoboo",
+      "index": 41,
+      "name_zh": "扑击布",
+      "name_en": "Sumoboo",
+      "rank": "A",
+      "tag": "失衡",
+      "aliases": [
+        "扑击",
+        "相扑布",
+        "相扑"
+      ],
+      "sprite": "sprites/41_扑击布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 184,
+        "diam": 192,
+        "collar_y": 255,
+        "collar_curve": 18.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "cryboo",
+      "index": 42,
+      "name_zh": "泪眼布",
+      "name_en": "Cryboo",
+      "rank": "A",
+      "tag": "火属性",
+      "aliases": [
+        "泪眼",
+        "哭哭布",
+        "流泪布",
+        "爱哭布"
+      ],
+      "sprite": "sprites/42_泪眼布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 192,
+        "collar_y": 250,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "devilboo",
+      "index": 43,
+      "name_zh": "恶魔布",
+      "name_en": "Devilboo",
+      "rank": "A",
+      "tag": "以太",
+      "aliases": [
+        "恶魔",
+        "小恶魔",
+        "红恶魔"
+      ],
+      "sprite": "sprites/43_恶魔布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 180,
+        "diam": 194,
+        "collar_y": 250,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "eous",
+      "index": 44,
+      "name_zh": "伊埃斯",
+      "name_en": "Eous",
+      "rank": "剧情",
+      "tag": "主角01号/法厄同",
+      "aliases": [
+        "01号",
+        "01",
+        "主角布",
+        "法厄同布",
+        "录像店布",
+        "招牌布"
+      ],
+      "sprite": "sprites/44_伊埃斯.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 200,
+        "cy": 178,
+        "diam": 196,
+        "collar_y": 248,
+        "collar_curve": 16.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "base_bangboo",
+      "index": 45,
+      "name_zh": "原型邦布",
+      "name_en": "Base Bangboo",
+      "rank": "经典",
+      "tag": "经典素体原版",
+      "aliases": [
+        "原版",
+        "素体",
+        "素体邦布",
+        "普通邦布",
+        "经典邦布",
+        "基础邦布",
+        "黑布"
+      ],
+      "sprite": "sprites/45_原型邦布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 182,
+        "diam": 194,
+        "collar_y": 254,
+        "collar_curve": 14.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    },
+    {
+      "id": "wandererboo",
+      "index": 46,
+      "name_zh": "流浪布",
+      "name_en": "Wandererboo",
+      "rank": "剧情",
+      "tag": "剧情/活动NPC",
+      "aliases": [
+        "流浪",
+        "流浪邦布",
+        "围巾布"
+      ],
+      "sprite": "sprites/46_流浪布.png",
+      "size": [
+        512,
+        512
+      ],
+      "head": {
+        "cx": 198,
+        "cy": 178,
+        "diam": 194,
+        "collar_y": 246,
+        "collar_curve": 20.0,
+        "feather": 8,
+        "border_px": 4,
+        "tint": null
+      }
+    }
+  ],
+  "style": "collar_bighead"
+}
